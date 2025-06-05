@@ -1,0 +1,78 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  body {
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+  }
+  
+  .form-container {
+    background: white;
+    padding: 2rem;
+    margin: 30px auto;
+    border: 1px solid #00000045; /* Borde negro delgado */
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* Sombra gris suave */
+    width: 100%;
+    max-width: 400px;
+  }
+  
+  
+  h1 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #000; /* púrpura fuerte */
+  }
+  
+  label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #444;
+  }
+  
+  input {
+    width: 100%;
+    padding: 0.7rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    transition: border-color 0.3s;
+  }
+  
+  input:focus {
+    border-color: #a64ac9;
+    outline: none;
+  }
+  input.error-border {
+    border-color: red !important;
+  }
+  
+  p.error-message {
+    color: red;
+    font-size: 0.875rem;
+    margin-top: -0.8rem;
+    margin-bottom: 1rem;
+  }
+  
+  button {
+    width: 100%;
+    padding: 0.75rem;
+    background: #6803e3eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+  
+  button:hover {
+    background: #7b2cbf;
+  }
+  

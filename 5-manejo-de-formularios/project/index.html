@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="./style.css">
+  <title>Registro de Evento</title>
+  
+</head>
+<body>
+
+  <h1>Registro de Evento</h1>
+  <form id="registroEvento">
+    <label for="nombre">Nombre completo:</label>
+    <input type="text" id="nombre" name="nombre" required>
+
+    <label for="correo">Correo electrónico:</label>
+    <input type="email" id="correo" name="correo" required>
+
+    <label for="telefono">Teléfono:</label>
+    <input type="tel" id="telefono" name="telefono" required>
+
+    <label>Intereses:</label>
+    <div class="checkbox-group">
+      <label><input type="checkbox" name="intereses" value="tecnología"> Tecnología</label>
+      <label><input type="checkbox" name="intereses" value="negocios"> Negocios</label>
+      <label><input type="checkbox" name="intereses" value="arte"> Arte</label>
+    </div>
+
+    <label>Horario preferido:</label>
+    <div class="radio-group">
+      <label><input type="radio" name="horario" value="mañana"> Mañana</label>
+      <label><input type="radio" name="horario" value="tarde"> Tarde</label>
+      <label><input type="radio" name="horario" value="noche"> Noche</label>
+    </div>
+
+    <label for="fecha">Fecha del evento:</label>
+    <input type="date" id="fecha" name="fecha" required>
+
+    <label for="hora">Hora preferida:</label>
+    <input type="time" id="hora" name="hora" required>
+
+    <label for="archivo">Documento de identificación (PDF, máx 2MB):</label>
+    <input type="file" id="archivo" name="archivo" accept="application/pdf">
+
+    <button type="submit">Registrarse</button>
+  </form>
+
+<script src="./app.js"></script>
+</body>
+</html>
+
